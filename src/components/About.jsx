@@ -14,7 +14,7 @@ export default function About() {
           className="relative rounded-xl overflow-hidden border border-[#c9a84c]/10 bg-[#0a1628] h-64 sm:h-85 lg:h-[480px] shadow-2xl"
         >
           <img 
-            src="/public/about.jpg" 
+            src="/about.jpg" 
             alt="Shipyard Industrial Facility" 
             className="w-full h-full object-cover opacity-75 mix-blend-luminosity filter brightness-95"
           />

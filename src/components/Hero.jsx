@@ -158,7 +158,7 @@ export default function Hero() {
             }}
           >
             <img 
-              src="/public/anchor.png" 
+              src="/anchor.png" 
               alt="Maritime Anchor Asset" 
               className="w-full h-full object-contain opacity-5 mix-blend-screen select-none pointer-events-none filter brightness-120 drop-shadow-[0_0_30px_rgba(255,255,255,0.05)]"
             />

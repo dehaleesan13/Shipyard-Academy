@@ -3,19 +3,19 @@ import { motion } from "framer-motion";
 export default function Gallery() {
   const images = [
     { 
-      src: "/public/gallery1.jpg", 
+      src: "/gallery1.jpg", 
       title: "Marine Engine & Valve Diagnostics" 
     },
     { 
-      src: "/public/gallery2.png", 
+      src: "/gallery2.png", 
       title: "Precision Arc & Heavy Steel Welding" 
     },
     { 
-      src: "/public/gallery3.jpg", 
+      src: "/gallery3.jpg", 
       title: "Hull Maintenance & Structural Rigging" 
     },
     { 
-      src: "/public/gallery4.jpg", 
+      src: "/gallery4.jpg", 
       title: "Shipyard Infrastructure & Crane Logistics" 
     },
   ];
